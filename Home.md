@@ -40,4 +40,4 @@
 
 ### **Tools**
 
-![alt text](https://pctechmag.com/wp-content/uploads/2016/05/Android-Studio1.jpg)
+![alt text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRxB08NNAyp57_a1_IyZHXb6QmEmsnqGdxQQjztc7oAUycBNO4)
