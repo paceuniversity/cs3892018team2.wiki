@@ -36,4 +36,6 @@
 
 ### **Communications**
 
+![alt text](http://www.gamasutra.com/db_area/images/news/2017/May/298790/Slack-logo.png)
+
 ### **Tools**
