@@ -24,20 +24,20 @@
     * [View Calendar Here](https://calendar.google.com/calendar/r?
            cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
-**Product Backlog**
+### **Product Backlog**
 
-**Architecture and Design**
+### **Architecture and Design**
 
-**Content**
+### **Content**
 
-**Sprint 1**
+### **Sprint 1**
 
-**Sprint 2**
+### **Sprint 2**
 
-**Sprint 3**
+### **Sprint 3**
 
-**Process Description**
+### **Process Description**
 
-**Communications**
+### **Communications**
 
-**Tools**
+### **Tools**
