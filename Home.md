@@ -39,3 +39,5 @@
 ![alt text](http://www.gamasutra.com/db_area/images/news/2017/May/298790/Slack-logo.png)
 
 ### **Tools**
+
+![alt text](https://pctechmag.com/wp-content/uploads/2016/05/Android-Studio1.jpg)
