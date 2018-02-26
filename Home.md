@@ -15,15 +15,11 @@
 ### **Description**
 
 ### **Idea Proposal**
-
-     * [Chinatown Tour Proposal]
-        (https://docs.google.com/document/d/1oCgb08PtefLZv6ccbFZTphDw_2KRPL9aZIbEX221pVo/edit?usp=sharing)
+* [Chinatown Tour Proposal](https://docs.google.com/document/d/1oCgb08PtefLZv6ccbFZTphDw_2KRPL9aZIbEX221pVo/edit?usp=sharing)
 
 ### **Calendar**
-
-    * [View Calendar Here](https://calendar.google.com/calendar/r?
-           cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
-
+* [View Calendar Here](https://calendar.google.com/calendar/r?cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+    
 ### **Product Backlog**
 
 ### **Architecture and Design**
