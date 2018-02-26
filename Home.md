@@ -1,8 +1,8 @@
-**App Name**
+### **App Name**
 
   Chinatown Tour 
 
-**Team**
+### **Team**
 
 |     Name      |     Role      |    Contact                    |
 | ------------- | ------------- |--------------                 |
@@ -12,14 +12,14 @@
 | Aleeya Rasool |               | aleeyaarasool62@gmail.com     |
 | Weili Zhong   |               | wz16874n@gmail.com            |
 
-**Description**
+### **Description**
 
-**Idea Proposal**
+### **Idea Proposal**
 
      * [Chinatown Tour Proposal]
         (https://docs.google.com/document/d/1oCgb08PtefLZv6ccbFZTphDw_2KRPL9aZIbEX221pVo/edit?usp=sharing)
 
-**Calendar**
+### **Calendar**
 
     * [View Calendar Here](https://calendar.google.com/calendar/r?
            cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
