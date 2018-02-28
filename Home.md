@@ -22,6 +22,7 @@ Chinatown Tour is the perfect app for people looking to pay a visit to Chinatown
 * [View Calendar Here](https://calendar.google.com/calendar/r?cid=YXNjZjNmNmFkaDdubjRuOXRiNGkzZmQxZGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
     
 ### **Product Backlog**
+* [Product Backlog](https://docs.google.com/spreadsheets/d/11f8UAokz0tMOBvG_PQg-UXeHymmWlCMVaytSVRh_I2M/edit?usp=sharing)
 
 ### **Architecture and Design**
 
