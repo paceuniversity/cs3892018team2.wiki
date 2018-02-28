@@ -6,7 +6,7 @@
 
 |     Name      |     Role      |    Contact                    |
 | ------------- | ------------- |--------------                 |
-| Niaz Ahmed    |               | niaz151@gmail.com             |
+| Niaz Ahmed    |  Team Leader  | niaz151@gmail.com             |
 | Jason Antigua |               | jasonantigua1@gmail.com       |
 | Anisha Miah   |               | anishamiah@gmail.com          |
 | Aleeya Rasool |               | aleeyaarasool62@gmail.com     |
