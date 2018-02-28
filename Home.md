@@ -13,7 +13,7 @@
 | Weili Zhong   |               | wz16874n@gmail.com            |
 
 ### **Description**
-Chinatown Tour is the perfect app for people looking to pay a visit to Chinatown, NYC. It is designed for individuals who want to learn about Chinatown’s history, discover the best places to eat, find living accommodations, visit points of interest and get information on transportation options. 
+Chinatown Tour is the perfect app for people looking to pay a visit to Chinatown, NYC. It is designed for individuals and explorers who want to learn about Chinatown’s history, discover the best places to eat, find living accommodations, visit points of interest as well as get information on transportation options. 
 
 ### **Idea Proposal**
 * [Chinatown Tour Proposal](https://docs.google.com/document/d/1oCgb08PtefLZv6ccbFZTphDw_2KRPL9aZIbEX221pVo/edit?usp=sharing)
