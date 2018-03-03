@@ -12,6 +12,10 @@
 | Aleeya Rasool |               | aleeyaarasool62@gmail.com     |
 | Weili Zhong   |               | wz16874n@gmail.com            |
 
+
+![alt text](https://c1.staticflickr.com/5/4782/39688187765_cb060e6138.jpg)
+
+
 ### **Description**
 Chinatown Tour is the perfect app for people looking to pay a visit to Chinatown, NYC. It is designed for individuals and explorers who want to learn about Chinatown’s history, discover the best places to eat, find living accommodations, visit points of interest as well as get information on transportation options. 
 
