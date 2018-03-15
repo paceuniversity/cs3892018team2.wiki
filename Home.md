@@ -30,9 +30,7 @@ Chinatown Tour is the perfect app for people looking to pay a visit to Chinatown
 
 * [Requirements Discovery](https://docs.google.com/document/d/12bFmTx5OXesKa3ezyrZuRit1DEhQcjhuAZty7RhWKDk/edit?usp=sharing)
 
-* [Requirements Validation From Team 5](https://docs.google.com/document/d/1P8F8jJfzAFW_hjQgaus7RiN2Ryl_HpbwicjSiBJdQOM/edit?usp=sharing)
-
-* [Team 2 Validations for Team 5](https://docs.google.com/document/d/1kSUmJxw_93kwDUyn1-sTK-Gi6dh1imQTjjilezLlCuM/edit?usp=sharing)
+* [Requirements Validation](https://docs.google.com/document/d/1kSUmJxw_93kwDUyn1-sTK-Gi6dh1imQTjjilezLlCuM/edit?usp=sharing)
 
 ### **Architecture and Design**
 
