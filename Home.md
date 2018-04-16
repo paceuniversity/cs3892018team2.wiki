@@ -52,9 +52,10 @@ Chinatown Tour is the perfect app for people looking to pay a visit to Chinatown
 
 * [Scrum Meetings](https://docs.google.com/document/d/18J7-qeZBwlB8Qk3dthti7lrouWgGc6W7n75qPE6lsHs/edit?usp=sharing)
 
+* [App research](https://docs.google.com/spreadsheets/d/1lSkdpRs2yAugwwzMmyqH8KkDMz0BAorcc2dFMV6g1J0/edit?usp=sharing)
+
 * [Demo](https:)
 
-* [App research](https:https://docs.google.com/spreadsheets/d/1lSkdpRs2yAugwwzMmyqH8KkDMz0BAorcc2dFMV6g1J0/edit#gid=1103773211)
 ### **Sprint 3**
 
 ### **Process Description**
