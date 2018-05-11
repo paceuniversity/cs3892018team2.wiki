@@ -4,13 +4,13 @@
 
 ### **Team**
 
-|     Name      |     Role      |    Contact                    |
-| ------------- | ------------- |--------------                 |
-| Niaz Ahmed    |  Team Leader  | niaz151@gmail.com             |
-| Jason Antigua |               | jasonantigua1@gmail.com       |
-| Anisha Miah   |               | anishamiah@gmail.com          |
-| Aleeya Rasool |               | aleeyaarasool62@gmail.com     |
-| Weili Zhong   |               | wz16874n@gmail.com            |
+|     Name      |     Role                          |    Contact                    |
+| ------------- | -------------                     |--------------                 |
+| Niaz Ahmed    | Product Owner, Developer, Tester  | niaz151@gmail.com             |
+| Jason Antigua | Developer, Tester, Researcher     | jasonantigua1@gmail.com       |
+| Anisha Miah   | Developer, Researcher             | anishamiah@gmail.com          |
+| Aleeya Rasool | Developer, Researcher             | aleeyaarasool62@gmail.com     |
+| Weili Zhong   | Scrum Master, Developer, Tester   | wz16874n@gmail.com            |
 
 
 ![alt text](https://c1.staticflickr.com/5/4782/39688187765_cb060e6138.jpg)
@@ -77,7 +77,7 @@ Chinatown Tour is the perfect app for people looking to pay a visit to Chinatown
 
 ### **Communications**
 
-![alt text](http://www.gamasutra.com/db_area/images/news/2017/May/298790/Slack-logo.png)
+![alt text](http://www.gamasutra.com/db_area/images/news/2017/May/298790/Slack-logo.png) ![alt text](https://i.pinimg.com/736x/9f/da/b9/9fdab986404a77fe189e9f2412ca346e--android-phones-android-apps.jpg)
 
 ### **Tools**
 
